@@ -1,7 +1,7 @@
 
 # Hi, I'm [南街北巷](https://github.com/deepinsea) 👋.
 
-后端 | Java开发工程师 🤖
+后端 | AI开发工程师 🤖
 
 主用 Git 管理平台：<br/>
 [![GitHub](https://img.shields.io/badge/GitHub-%E5%8D%97%E9%A3%8E%E5%8C%97%E5%B7%B7-red)](https://github.com/deepinsea)
