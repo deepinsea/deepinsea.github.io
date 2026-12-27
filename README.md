@@ -11,7 +11,7 @@
 
 :heart: 旅游| :black_heart: 极客 | :blue_heart: 电影
 
-- :earth_americas: 湖南-长沙
+- :earth_americas: 上海
 - :video_game: like 小游戏
 - :gem: like 看电影 听音乐
 
