@@ -1,32 +1,102 @@
+<img src="https://raw.githubusercontent.com/hexojs/logo/master/hexo-logo-avatar.png" alt="Hexo logo" width="100" height="100" align="right" />
 
-# Hi, I'm [南街北巷](https://github.com/deepinsea) 👋.
+# Hexo
 
-后端 | AI开发工程师 🤖
+> A fast, simple & powerful blog framework, powered by [Node.js](https://nodejs.org).
 
-主用 Git 管理平台：<br/>
-[![GitHub](https://img.shields.io/badge/GitHub-%E5%8D%97%E9%A3%8E%E5%8C%97%E5%B7%B7-red)](https://github.com/deepinsea)
-[![Gitee](https://img.shields.io/badge/Gitee-%E5%8D%97%E9%A3%8E%E5%8C%97%E5%B7%B7-orange.svg)](https://gitee.com/deepinsea)
+[Website](https://hexo.io) |
+[Documentation](https://hexo.io/docs/) |
+[Installation Guide](https://hexo.io/docs/#Installation) |
+[Contribution Guide](https://hexo.io/docs/contributing) |
+[Code of Conduct](CODE_OF_CONDUCT.md) |
+[API](https://hexo.io/api/) |
+[Twitter](https://twitter.com/hexojs)
 
-## About me
+[![NPM version](https://badge.fury.io/js/hexo.svg)](https://www.npmjs.com/package/hexo)
+![Required Node version](https://img.shields.io/node/v/hexo)
+[![Build Status](https://github.com/hexojs/hexo/workflows/Tester/badge.svg)](https://github.com/hexojs/hexo/actions?query=workflow%3ATester)
+[![dependencies Status](https://img.shields.io/librariesio/release/npm/hexo)](https://libraries.io/npm/hexo)
+[![Coverage Status](https://coveralls.io/repos/hexojs/hexo/badge.svg?branch=master)](https://coveralls.io/r/hexojs/hexo?branch=master)
+[![Gitter](https://badges.gitter.im/hexojs/hexo.svg)](https://gitter.im/hexojs/hexo)
+[![Discord Chat](https://img.shields.io/badge/chat-on%20discord-7289da.svg)](https://discord.gg/teM2Anj)
+[![Telegram Chat](https://img.shields.io/badge/chat-on%20telegram-32afed.svg)](https://t.me/hexojs)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fhexojs%2Fhexo.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fhexojs%2Fhexo?ref=badge_shield)
+[![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-v2.0%20adopted-ff69b4.svg)](CODE_OF_CONDUCT.md)
 
-:heart: 旅游| :black_heart: 极客 | :blue_heart: 电影
+## Features
 
-- :earth_americas: 上海
-- :video_game: like 小游戏
-- :gem: like 看电影 听音乐
+- Blazing fast generating
+- Support for GitHub Flavored Markdown and most Octopress plugins
+- One-command deploy to GitHub Pages, Heroku, etc.
+- Powerful API for limitless extensibility
+- Hundreds of [themes](https://hexo.io/themes/) & [plugins](https://hexo.io/plugins/)
 
-## Reach me
+## Quick Start
 
-[![Github](https://img.shields.io/badge/GitHub-%E5%8D%97%E9%A3%8E%E5%8C%97%E5%B7%B7-red.svg)](https://github.com/deepinsea)
-[![Gitee](https://img.shields.io/badge/Gitee-%E5%8D%97%E9%A3%8E%E5%8C%97%E5%B7%B7-orange.svg)](https://gitee.com/deepinsea)
-[![CSDN](https://img.shields.io/badge/CSDN-%E5%8D%97%E9%A3%8E%E5%8C%97%E5%B7%B7-yellow.svg)](https://blog.csdn.net/weixin_44722690)
-[![music](https://img.shields.io/badge/Music-%E5%8D%97%E9%A3%8E%E5%8C%97%E5%B7%B7-green.svg)](https://music.163.com/)
+**Install Hexo**
 
-### Interesting stats
+``` bash
+$ npm install hexo-cli -g
+```
 
-![Sarthak's stats](https://github-readme-stats.shion.dev/api?username=deepinsea&show_icons=true)
+Install with [brew](https://brew.sh/) on macOS and Linux:
 
-Thanks for stopping by! 😁
+```bash
+$ brew install hexo
+```
 
----
+**Setup your blog**
 
+``` bash
+$ hexo init blog
+$ cd blog
+```
+
+**Start the server**
+
+``` bash
+$ hexo server
+```
+
+**Create a new post**
+
+``` bash
+$ hexo new "Hello Hexo"
+```
+
+**Generate static files**
+
+``` bash
+$ hexo generate
+```
+
+## More Information
+
+- Read the [documentation](https://hexo.io/)
+- Visit the [Awesome Hexo](https://github.com/hexojs/awesome-hexo) list
+- Find solutions in [troubleshooting](https://hexo.io/docs/troubleshooting.html)
+- Join discussion on [Google Group](https://groups.google.com/group/hexo), [Discord](https://discord.gg/teM2Anj), [Gitter](https://gitter.im/hexojs/hexo) or [Telegram](https://t.me/hexojs)
+- See the [plugin list](https://hexo.io/plugins/) and the [theme list](https://hexo.io/themes/) on wiki
+- Follow [@hexojs](https://twitter.com/hexojs) for latest news
+
+## Contributing
+
+We welcome you to join the development of Hexo. Please see [contributing document](https://hexo.io/docs/contributing). 🤗
+
+Also, we welcome PR or issue to [official-plugins](https://github.com/hexojs).
+
+## Contributors
+
+[![](https://opencollective.com/Hexo/contributors.svg?width=890)](https://github.com/hexojs/hexo/graphs/contributors)
+
+## Backers
+
+[![Backers](https://opencollective.com/hexo/tiers/backers.svg?avatarHeight=36&width=600)](https://opencollective.com/hexo)
+
+## Sponsors
+
+[![Sponsors](https://opencollective.com/hexo/tiers/sponsors.svg?width=600)](https://opencollective.com/hexo)
+
+## License
+
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fhexojs%2Fhexo.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fhexojs%2Fhexo?ref=badge_large)
