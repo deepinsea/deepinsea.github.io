@@ -1,0 +1,10 @@
+<main class="main-body">
+  <h2 class="page-title">留言</h2>
+  <% if (theme.o3o && theme.o3o.enable) { %>
+  <o3o key="<%= theme.o3o.key %>" api="<%= theme.o3o.api %>"></o3o>
+  <%- js('/o3o/o3o.js') %>
+  <%- css('css/o3o') %>
+  <% } else { %>
+  <div class="article">留言功能尚未启用。可在 <code>themes/insnow/_config.yml</code> 中配置 <code>o3o</code> 后开启。</div>
+  <% } %>
+</main>

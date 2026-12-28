@@ -1,0 +1,25 @@
+# Footer 链接配置
+footer:
+  github: https://github.com/deepinsea
+  wechat: ''          # 微信二维码图片地址，留空则隐藏图标
+  mail: ''            # 例如 mailto:you@example.com，留空则隐藏图标
+  rss: /atom.xml
+  beian: ''           # 备案号，例如 粤ICP备xxxxxxxx号；留空则不显示
+
+# 留言板（o3o）配置
+# 默认关闭；如需启用，请自行部署 o3o 服务并填写 key 与 api
+o3o:
+  enable: false
+  key: ''
+  api: ''
+
+# 收藏页面配置
+collection:
+  - title: Hexo 官方文档
+    link: https://hexo.io/zh-cn/docs/
+    author: Hexo
+    site: https://hexo.io/
+  - title: insnow 主题食用指南
+    link: https://xmizore.github.io/article/insnow%E4%B8%BB%E9%A2%98%E9%A3%9F%E7%94%A8%E6%8C%87%E5%8D%97/
+    author: Mizore
+    site: https://xmizore.github.io/
