@@ -24,7 +24,7 @@
 
 ### Interesting stats
 
-![Sarthak's stats](https://github-readme-stats.vercel.app/api?username=deepinsea&show_icons=true)
+![Sarthak's stats](https://github-readme-stats.shion.dev/api?username=deepinsea&show_icons=true)
 
 Thanks for stopping by! 😁
 
