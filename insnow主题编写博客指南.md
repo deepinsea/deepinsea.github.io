@@ -35,7 +35,15 @@
 
 修改文章后刷新浏览器即可看到更新（本地服务会监听文件变化）。
 
-### 2.2 一键构建与发布部署
+### 2.2 GitHub Actions 自动部署（推荐）
+
+工作流文件：`.github/workflows/deploy-pages.yml`。当 `blog/**` 或该工作流文件推送到 `main` 分支时自动触发，也可在 Actions 页面手动触发 `workflow_dispatch`。
+
+流程基于当前目录结构：在 `blog/` 下使用 Node.js 22 与 `yarn install --frozen-lockfile` 安装依赖 → `yarn clean && yarn build` 生成静态站点 → 写入 `.nojekyll` → 由 GitHub 官方 `actions/deploy-pages` 发布。
+
+**启用前需在 GitHub 仓库 Settings → Pages → Build and deployment 中，将 Source 设为 `GitHub Actions`**（一次性设置）。之后提交文章并推送到 `main`，等待约 1–2 分钟即可在线看到更新，无需本地安装 Git 凭据，也无需维护 `gh-pages` 分支。
+
+### 2.3 本地一键构建与发布部署（备选）
 
 双击项目根目录的 **`manage.cmd`**，按顺序执行：
 
@@ -45,14 +53,9 @@ hexo generate   → 生成静态页面到 blog/public/
 hexo deploy     → 通过 hexo-deployer-git 推送到 gh-pages 分支
 ```
 
-部署目标为 `https://github.com/deepinsea/deepinsea.github.io.git` 的 **`gh-pages`** 分支，因此不会覆盖 `main` 上的 Hexo 框架源码。
+此方式将静态站点推送到 `gh-pages` 分支，仅在 Pages 源设为 `Deploy from a branch`（`gh-pages` / `(root)`）时生效；需本地已配置 Git HTTPS 凭据（或改用 SSH 并修改 `blog/_config.yml` 的 `deploy.repo`）。若已切换为 GitHub Actions 源，请直接使用 2.2 的自动部署。
 
-**首次部署前需完成两项准备：**
-
-1. 在 GitHub 仓库 Settings → Pages → Build and deployment 中，将 Source 设为 `Deploy from a branch`，Branch 选 `gh-pages`、目录选 `/ (root)`。
-2. 配置 Git 推送凭据。使用 HTTPS 时确保已安装 Git Credential Manager 并完成 GitHub 登录；若偏好 SSH，可将 `blog/_config.yml` 中的 `deploy.repo` 改为 `git@github.com:deepinsea/deepinsea.github.io.git`。
-
-### 2.3 常用手动命令
+### 2.4 常用手动命令
 
 以下命令均在 `blog/` 目录下执行：
 
@@ -283,7 +286,7 @@ insnow 是一款极简风格主题，核心特性包括：
 | 收藏页空白 | 检查页面 Front-matter 是否为 `layout: collection`（单数），以及 `themes/insnow/_config.yml` 中 `collection` 是否为合法 YAML 列表 |
 | 关于 / 分类 / 标签页 404 | 确认 `blog/source/<page>/index.md` 存在且 `layout` 与第 5 节一致；必要时执行 `hexo clean && hexo generate` |
 | 部署报认证失败 | 确认 Git HTTPS 凭据或 SSH Key 已配置；也可先在 `blog/` 手动执行 `hexo deploy` 观察详细错误 |
-| 部署后 GitHub Pages 仍显示旧内容 | 确认仓库 Pages 源为 `gh-pages` / `(root)`，并等待 GitHub 构建完成（通常 1–2 分钟） |
+| 部署后 GitHub Pages 仍显示旧内容 | 若使用 GitHub Actions，确认 Settings → Pages 的 Source 已设为 `GitHub Actions`，并在 Actions 页确认 `Deploy Hexo Blog to GitHub Pages` 运行成功；若使用 `manage.cmd`，确认 Pages 源为 `gh-pages` / `(root)`。等待 1–2 分钟后刷新 |
 | 本地 4000 端口被占用 | 关闭占用 4000 端口的旧服务，或手动运行 `hexo server --port 4001` |
 | 导航链接指向错误路径 | 主题导航使用根绝对路径（`/about` 等），适用于根域名部署；若要部署到子路径，需同步修改 `layout/_partial/header.ejs` 等模板 |
 
